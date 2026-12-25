@@ -1,0 +1,270 @@
+{
+ "real": {
+  "frechet": 2.6070192917499244,
+  "accuracy": 0.5494,
+  "note": "2,000 training images against the validation images; accuracy is the judge's on validation"
+ },
+ "guidance": {
+  "DDIM": [
+   {
+    "sampler": "DDIM",
+    "steps": 16,
+    "network_calls": 16,
+    "guidance": 1.0,
+    "frechet": 28.411935448757212,
+    "accuracy": 0.026,
+    "seconds_per_image": 0.035215947031974795
+   },
+   {
+    "sampler": "DDIM",
+    "steps": 16,
+    "network_calls": 16,
+    "guidance": 1.5,
+    "frechet": 26.097209625491573,
+    "accuracy": 0.05,
+    "seconds_per_image": 0.06753896498680115
+   },
+   {
+    "sampler": "DDIM",
+    "steps": 16,
+    "network_calls": 16,
+    "guidance": 2.0,
+    "frechet": 24.134988707321796,
+    "accuracy": 0.0835,
+    "seconds_per_image": 0.06817145705223084
+   },
+   {
+    "sampler": "DDIM",
+    "steps": 16,
+    "network_calls": 16,
+    "guidance": 3.0,
+    "frechet": 21.809787949562637,
+    "accuracy": 0.1635,
+    "seconds_per_image": 0.06726571249961853
+   },
+   {
+    "sampler": "DDIM",
+    "steps": 16,
+    "network_calls": 16,
+    "guidance": 4.0,
+    "frechet": 21.32818217345119,
+    "accuracy": 0.2145,
+    "seconds_per_image": 0.06826880764961242
+   }
+  ],
+  "Flow, Euler": [
+   {
+    "sampler": "Flow, Euler",
+    "steps": 16,
+    "network_calls": 16,
+    "guidance": 1.0,
+    "frechet": 19.582791274940863,
+    "accuracy": 0.0645,
+    "seconds_per_image": 0.03402206397056579
+   },
+   {
+    "sampler": "Flow, Euler",
+    "steps": 16,
+    "network_calls": 16,
+    "guidance": 1.5,
+    "frechet": 16.155499265729386,
+    "accuracy": 0.1385,
+    "seconds_per_image": 0.07099438846111297
+   },
+   {
+    "sampler": "Flow, Euler",
+    "steps": 16,
+    "network_calls": 16,
+    "guidance": 2.0,
+    "frechet": 13.767862872040567,
+    "accuracy": 0.233,
+    "seconds_per_image": 0.06931397652626038
+   },
+   {
+    "sampler": "Flow, Euler",
+    "steps": 16,
+    "network_calls": 16,
+    "guidance": 3.0,
+    "frechet": 12.329647236109167,
+    "accuracy": 0.3655,
+    "seconds_per_image": 0.06711112797260284
+   },
+   {
+    "sampler": "Flow, Euler",
+    "steps": 16,
+    "network_calls": 16,
+    "guidance": 4.0,
+    "frechet": 13.242030091478942,
+    "accuracy": 0.442,
+    "seconds_per_image": 0.07743222093582153
+   }
+  ]
+ },
+ "steps": {
+  "DDIM": [
+   {
+    "sampler": "DDIM",
+    "steps": 4,
+    "network_calls": 4,
+    "guidance": 4.0,
+    "frechet": 53.67853410021243,
+    "accuracy": 0.089,
+    "seconds_per_image": 0.016684139013290404
+   },
+   {
+    "sampler": "DDIM",
+    "steps": 8,
+    "network_calls": 8,
+    "guidance": 4.0,
+    "frechet": 30.660265652822254,
+    "accuracy": 0.1775,
+    "seconds_per_image": 0.03427445149421692
+   },
+   {
+    "sampler": "DDIM",
+    "steps": 16,
+    "network_calls": 16,
+    "guidance": 4.0,
+    "frechet": 21.32818217345119,
+    "accuracy": 0.2145,
+    "seconds_per_image": 0.06655147898197174
+   },
+   {
+    "sampler": "DDIM",
+    "steps": 32,
+    "network_calls": 32,
+    "guidance": 4.0,
+    "frechet": 17.236043096914912,
+    "accuracy": 0.264,
+    "seconds_per_image": 0.13299303460121153
+   },
+   {
+    "sampler": "DDIM",
+    "steps": 64,
+    "network_calls": 64,
+    "guidance": 4.0,
+    "frechet": 16.6464387170326,
+    "accuracy": 0.2735,
+    "seconds_per_image": 0.26570168805122374
+   }
+  ],
+  "DDPM (random steps)": [
+   {
+    "sampler": "DDPM (random steps)",
+    "steps": 16,
+    "network_calls": 16,
+    "guidance": 4.0,
+    "frechet": 32.312440789077,
+    "accuracy": 0.2365,
+    "seconds_per_image": 0.06581834650039672
+   },
+   {
+    "sampler": "DDPM (random steps)",
+    "steps": 32,
+    "network_calls": 32,
+    "guidance": 4.0,
+    "frechet": 23.129339449911924,
+    "accuracy": 0.3105,
+    "seconds_per_image": 0.13309469056129455
+   },
+   {
+    "sampler": "DDPM (random steps)",
+    "steps": 64,
+    "network_calls": 64,
+    "guidance": 4.0,
+    "frechet": 17.053032365348805,
+    "accuracy": 0.3525,
+    "seconds_per_image": 0.2652390654087067
+   }
+  ],
+  "Flow, Euler": [
+   {
+    "sampler": "Flow, Euler",
+    "steps": 4,
+    "network_calls": 4,
+    "guidance": 3.0,
+    "frechet": 35.838348439935785,
+    "accuracy": 0.1905,
+    "seconds_per_image": 0.017040427923202515
+   },
+   {
+    "sampler": "Flow, Euler",
+    "steps": 8,
+    "network_calls": 8,
+    "guidance": 3.0,
+    "frechet": 18.79308392825348,
+    "accuracy": 0.3105,
+    "seconds_per_image": 0.03322756052017212
+   },
+   {
+    "sampler": "Flow, Euler",
+    "steps": 16,
+    "network_calls": 16,
+    "guidance": 3.0,
+    "frechet": 12.329647236109167,
+    "accuracy": 0.3655,
+    "seconds_per_image": 0.06821694099903107
+   },
+   {
+    "sampler": "Flow, Euler",
+    "steps": 32,
+    "network_calls": 32,
+    "guidance": 3.0,
+    "frechet": 10.177545454851945,
+    "accuracy": 0.384,
+    "seconds_per_image": 0.13310468590259553
+   },
+   {
+    "sampler": "Flow, Euler",
+    "steps": 64,
+    "network_calls": 64,
+    "guidance": 3.0,
+    "frechet": 9.518285714669,
+    "accuracy": 0.386,
+    "seconds_per_image": 0.26968402409553527
+   }
+  ],
+  "Flow, Heun": [
+   {
+    "sampler": "Flow, Heun",
+    "steps": 2,
+    "network_calls": 3,
+    "guidance": 3.0,
+    "frechet": 53.607236190539574,
+    "accuracy": 0.1275,
+    "seconds_per_image": 0.012930554032325745
+   },
+   {
+    "sampler": "Flow, Heun",
+    "steps": 4,
+    "network_calls": 7,
+    "guidance": 3.0,
+    "frechet": 18.822055842908064,
+    "accuracy": 0.307,
+    "seconds_per_image": 0.029053828597068787
+   },
+   {
+    "sampler": "Flow, Heun",
+    "steps": 8,
+    "network_calls": 15,
+    "guidance": 3.0,
+    "frechet": 11.777330511771488,
+    "accuracy": 0.3555,
+    "seconds_per_image": 0.06239242911338806
+   },
+   {
+    "sampler": "Flow, Heun",
+    "steps": 16,
+    "network_calls": 31,
+    "guidance": 3.0,
+    "frechet": 9.954576486836523,
+    "accuracy": 0.3775,
+    "seconds_per_image": 0.12952888357639314
+   }
+  ]
+ },
+ "chosen_guidance": {
+  "ddpm": 4.0,
+  "flow": 3.0
+ }
+}
