@@ -15,7 +15,7 @@ image here was generated; none is a photograph from the dataset.
 
 Trained on Tiny ImageNet shrunk to 32 x 32 pixels: 100,000 images in 200 classes. Each model is a 7.0 million
 parameter U-Net trained for 12,000 steps of 64 images, which is under eight passes over the data and took 84 minutes
-(flow matching) and 99 minutes (DDPM) on an Apple M3 Pro.
+(flow matching) and 99 minutes (DDPM) on a laptop.
 
 Samples are judged by a separate classifier trained on the real images (54.9% correct on real validation images).
 "Fréchet distance" is the distance between its features for 2,000 samples, ten per class, and for the 10,000 real
@@ -59,7 +59,7 @@ Guidance, at 16 steps:
   where chance is 0.5% and real images get 54.9%. Guidance 4 raises that to 44.2%.
 - **More guidance is not always more realistic.** For flow matching the Fréchet distance is best at 3 and worse again
   at 4, while class accuracy keeps rising: pictures become more typical of their class and less varied.
-- Guidance doubles the cost of a step: 16 steps take 34 ms per image without it and 68 ms with it (M3 Pro GPU, batches
+- Guidance doubles the cost of a step: 16 steps take 34 ms per image without it and 68 ms with it (laptop GPU, batches
   of 250).
 
 The step-count table uses the best guidance scale from this sweep for each model (3 for flow matching, 4 for DDPM).
